@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/creating-a-single-object-of-its-kind-and-ensuring-a-single-point-of-access-to-it-53470a2aafbd)
